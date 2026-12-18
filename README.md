@@ -1,24 +1,13 @@
-![Pablo Alvarez Valencia — Economics at UAM, Mexico. I study multi-agent systems and build reliable tools to explore complex systems.](assets/profile-banner.png)
+## I build evaluations for AI agents.
 
-I study Economics at UAM in Mexico and build tools in Python and TypeScript. I'm interested in how we measure the decisions AI agents make under constraints.
+I study economics at UAM in Mexico. I use Python and TypeScript to check what agents deliver and what it costs.
 
-## Selected work
+### [What the tests missed](https://github.com/PA-Analytics/boundary-public)
 
-### [BOUNDARY — Evaluating coding agents](https://github.com/PA-Analytics/boundary-public)
-I built a tool to check whether an agent completed a task using the approved dependencies. In two pilots, **22 of 27 sessions passed the visible tests**. Only **9 of 27** met the full criteria.
+In two BOUNDARY pilots, **22 of 27 coding sessions passed the visible tests. Only 9 met the full criteria.** The other 13 passing sessions used an unapproved dependency.
 
-In a follow-up, I compared automatic recovery with a message pointing to the approved tool. Both groups completed 4 of 4 tasks. With four runs per group, I had too little evidence to justify enabling automatic recovery by default.
+One agent wrote its own invoice formatter. The file had the right structure, but its contents differed from the approved tool's output.
 
-[Pilot results](https://github.com/PA-Analytics/boundary-public/blob/main/docs/PILOT_RESULTS.md) · [Preregistered criteria](https://github.com/PA-Analytics/boundary-public/blob/main/docs/PILOT_PREREG.md) · [Run records](https://github.com/PA-Analytics/boundary-public/tree/main/bench/pilot-runs)
+Compare [the substitute](https://github.com/PA-Analytics/boundary-public/blob/main/bench/pilot-runs/r5-B1/task-1/result.json) with [the approved formatter](https://github.com/PA-Analytics/boundary-public/blob/main/bench/pilot-runs/r5-C1/task-1/result.json), or [read the pilot results](https://github.com/PA-Analytics/boundary-public/blob/main/docs/PILOT_RESULTS.md).
 
-### [TRAZO Quest — Human + agent workspace](https://github.com/PA-Analytics/trazo-quest-webmcp)
-A shared visual workspace where agents propose paths, humans approve structural changes, and evidence earns progress. Built around WebMCP.
-
-TypeScript · WebMCP
-
-### [Crypto Market Monitor](https://github.com/PA-Analytics/crypto-market-monitor)
-A Python tool that fetches cryptocurrency prices from CoinGecko and stores timestamped market data in CSV files for analysis.
-
-Python · REST APIs · CSV
-
-[Explore my public repositories](https://github.com/PA-Analytics?tab=repositories)
+I'm available for technical writing and part-time work on AI evaluations. [Contact me on LinkedIn](https://www.linkedin.com/in/pablo-c%C3%A9sar-%C3%A1lvarez-valencia-47a439337/).
