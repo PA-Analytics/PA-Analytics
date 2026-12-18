@@ -1,28 +1,13 @@
-![Pablo Alvarez Valencia — Economics at UAM, Mexico. I study multi-agent systems and build reliable tools to explore complex systems.](assets/profile-banner.png)
+## I build evaluations for AI agents.
 
-I study Economics at UAM in Mexico. I build learning tools and experiment with AI agents: how they coordinate, use tools, and handle mistakes.
+I study economics at UAM in Mexico. I use Python and TypeScript to check what agents deliver and what it costs.
 
-## Selected work
+### [What the tests missed](https://github.com/PA-Analytics/boundary-public)
 
-### [TRAZO — Agentic learning](https://github.com/PA-Analytics/trazo-programs)
-An agentic learning platform that turns learning goals into an interactive quest map.
+In two BOUNDARY pilots, **22 of 27 coding sessions passed the visible tests. Only 9 met the full criteria.** The other 13 passing sessions used an unapproved dependency.
 
-TypeScript · Google Cloud · Gemini
+One agent wrote its own invoice formatter. The file had the right structure, but its contents differed from the approved tool's output.
 
-### [TRAZO Quest — Human + agent workspace](https://github.com/PA-Analytics/trazo-quest-webmcp)
-A shared visual workspace where agents propose paths, humans approve structural changes, and evidence earns progress. Built around WebMCP.
+Compare [the substitute](https://github.com/PA-Analytics/boundary-public/blob/main/bench/pilot-runs/r5-B1/task-1/result.json) with [the approved formatter](https://github.com/PA-Analytics/boundary-public/blob/main/bench/pilot-runs/r5-C1/task-1/result.json), or [read the pilot results](https://github.com/PA-Analytics/boundary-public/blob/main/docs/PILOT_RESULTS.md).
 
-TypeScript · WebMCP
-
-### [Crypto Market Monitor](https://github.com/PA-Analytics/crypto-market-monitor)
-A Python tool that fetches cryptocurrency prices from CoinGecko and stores timestamped market data in CSV files for analysis.
-
-Python · REST APIs · CSV
-
-## Background
-
-- Studying economics at Universidad Autónoma Metropolitana.
-- Building with Python and TypeScript, with an interest in financial analytics and human–AI collaboration.
-- Exploring SQL for data analysis.
-
-[Explore my public repositories](https://github.com/PA-Analytics?tab=repositories)
+I'm available for technical writing and part-time work on AI evaluations. [Contact me on LinkedIn](https://www.linkedin.com/in/pablo-c%C3%A9sar-%C3%A1lvarez-valencia-47a439337/).
